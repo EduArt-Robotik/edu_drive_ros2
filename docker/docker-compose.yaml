@@ -17,6 +17,7 @@ services:
             - EDU_ROBOT_NAMESPACE=${EDU_ROBOT_NAMESPACE}
             - RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION}
             - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
+            - CYCLONEDDS_URI=/home/user/ros/launch_content/cyclone_profile.xml
         network_mode: "host"
         command: bash -c 'cd /home/user/ros/launch_content; ros2 launch edu_bot.launch.py'
         # command: /bin/bash
